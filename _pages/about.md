@@ -20,7 +20,7 @@ Recent News
 <div class="news-list">
   <div class="news-item">
     <span class="news-date">12/2026</span>
-    <span class="news-text">Joined the FACT-Lab at HKUST as a visiting student.</span>
+    <span class="news-text">Joined the <a href="https://fact-lab.hkust.edu.hk/" target="_blank" rel="noopener">FACT-Lab</a> at HKUST as a visiting student.</span>
   </div>
   <div class="news-item">
     <span class="news-date">11/2026</span>
