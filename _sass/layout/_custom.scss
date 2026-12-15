@@ -216,6 +216,8 @@ html[data-theme="dark"] {
 /* Larger name in the sidebar. Matches the specificity of
    `.sidebar .author__name` in _sidebar.scss so it actually wins. */
 .sidebar .author__name {
+    width: fit-content;
+    text-align: center;
     font-size: $type-size-3;
 }
 
