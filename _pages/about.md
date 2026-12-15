@@ -19,6 +19,10 @@ Recent News
 ======
 <div class="news-list">
   <div class="news-item">
+    <span class="news-date">12/2026</span>
+    <span class="news-text">Joined the FACT-Lab at HKUST as a visiting student.</span>
+  </div>
+  <div class="news-item">
     <span class="news-date">11/2026</span>
     <span class="news-text">One co-authored paper was accepted to <strong>DATE 2027</strong>.</span>
   </div>
