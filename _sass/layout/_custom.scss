@@ -219,6 +219,13 @@ html[data-theme="dark"] {
     font-size: $type-size-3;
 }
 
+.author__name-zh {
+    display: block;
+    margin-top: 0.25em;
+    font-size: 0.65em;
+    font-weight: 400;
+}
+
 /* The name already appears in the sidebar, so remove the duplicate page
    title entirely. The name is still exposed to search engines via the
    <title> tag and the <meta itemprop="headline"> next to it. */
