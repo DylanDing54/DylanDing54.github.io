@@ -11,7 +11,7 @@ redirect_from:
 
 About Me
 ======
-I am currently a visiting student at [Hong Kong University of Science and Technology](https://hkust.edu.hk/), where I am fortunate to be advised by [Prof. Yuan Xie](https://ece.hkust.edu.hk/yuanxie). I am pursuing my master's degree in Integrated Circuit Engineering at [Peking University](https://www.pku.edu.cn/) under the supervision of [Prof. Tianyu Jia](https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/jty/index.htm) and [Prof. Dunshan Yu](https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/yds/index.htm). Previously, I received my bachelor's degree in Integrated Circuit Design and Integrated Systems from Hefei University of Technology.
+I am Yifan Ding (丁一凡), currently a visiting student at [Hong Kong University of Science and Technology](https://hkust.edu.hk/), where I am fortunate to be advised by [Prof. Yuan Xie](https://ece.hkust.edu.hk/yuanxie). I am pursuing my master’s degree in Integrated Circuit Engineering at [Peking University](https://www.pku.edu.cn/) under the supervision of [Prof. Tianyu Jia](https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/jty/index.htm) and [Prof. Dunshan Yu](https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/yds/index.htm). Previously, I received my bachelor’s degree in Integrated Circuit Design and Integrated Systems from Hefei University of Technology.
 
 My research mainly focuses on the intersection of computer architecture and AI systems. I am especially interested in how emerging integration technologies such as 3D stacking, chiplets, and optical interconnects can be co-designed with algorithm optimization to make large-model inference and training more efficient.
 

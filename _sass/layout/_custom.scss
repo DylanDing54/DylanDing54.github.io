@@ -216,16 +216,7 @@ html[data-theme="dark"] {
 /* Larger name in the sidebar. Matches the specificity of
    `.sidebar .author__name` in _sidebar.scss so it actually wins. */
 .sidebar .author__name {
-    width: fit-content;
-    text-align: center;
     font-size: $type-size-3;
-}
-
-.author__name-zh {
-    display: block;
-    margin-top: 0.25em;
-    font-size: 0.65em;
-    font-weight: 400;
 }
 
 /* The name already appears in the sidebar, so remove the duplicate page
@@ -275,7 +266,7 @@ html[data-theme="dark"] {
 }
 
 /* The theme insets the avatar image inside 5px of padding and a 1px
-   border, so the visible circle starts 6px right of the links
+   border, so the visible circle starts 6px right of the name and links
    below it. Drop the inset so the circle shares the same left edge.
    Note: the include puts `author__avatar` on the <img> itself as well as
    on its wrapping <div>, so `img.author__avatar` is the element that
@@ -291,15 +282,9 @@ img.author__avatar {
    narrower screens they sit side by side in a table row, where these
    would misalign them. */
 @include breakpoint($large) {
-    $portrait-width: 165px;
-
     .author__avatar img,
     img.author__avatar {
-        max-width: $portrait-width;
-    }
-
-    .sidebar .author__name {
-        width: $portrait-width;
+        max-width: 165px;
     }
 
     /* px rather than em: the theme sets `line-height: 1` here, and the
