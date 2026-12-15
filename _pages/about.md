@@ -90,8 +90,8 @@ Publications
 {% endfor %}
 </div>
 
-Honors and Awards
-======
+# Selected Honors and Awards {#honors-and-awards}
+
 {% comment %}
 Hidden for now:
 * Science and Technology Activity Award, Hefei University of Technology
