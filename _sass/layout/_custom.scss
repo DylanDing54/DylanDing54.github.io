@@ -275,7 +275,7 @@ html[data-theme="dark"] {
 }
 
 /* The theme insets the avatar image inside 5px of padding and a 1px
-   border, so the visible circle starts 6px right of the name and links
+   border, so the visible circle starts 6px right of the links
    below it. Drop the inset so the circle shares the same left edge.
    Note: the include puts `author__avatar` on the <img> itself as well as
    on its wrapping <div>, so `img.author__avatar` is the element that
@@ -291,9 +291,15 @@ img.author__avatar {
    narrower screens they sit side by side in a table row, where these
    would misalign them. */
 @include breakpoint($large) {
+    $portrait-width: 165px;
+
     .author__avatar img,
     img.author__avatar {
-        max-width: 165px;
+        max-width: $portrait-width;
+    }
+
+    .sidebar .author__name {
+        width: $portrait-width;
     }
 
     /* px rather than em: the theme sets `line-height: 1` here, and the
